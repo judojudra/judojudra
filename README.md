@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Aarshin</h1>
 <h3 align="center">A passionate cloud developer</h3>
 
-- 🔭 I’m currently working on **SAP on AWS**
+- 🔭 I’m currently working on **Rpi on AWS**
 
 - 🌱 I’m currently learning **Terraform, Linux, Azure**
 
